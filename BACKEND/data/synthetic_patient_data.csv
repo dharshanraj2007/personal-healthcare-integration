@@ -1,0 +1,1001 @@
+Patient_ID,Age,Gender,Symptoms,Blood_Pressure,Heart_Rate,Temperature,Pre_Existing_Conditions,Risk_Level
+PID-0001,40,Female,Chest Pain,151,109,38.0,Hypertension,High
+PID-0002,53,Male,Injury,167,115,38.6,Heart Disease,High
+PID-0003,90,Male,Injury,124,125,36.8,Asthma,High
+PID-0004,44,Male,Breathlessness,110,96,36.2,Asthma,High
+PID-0005,10,Female,Injury,148,90,36.2,Asthma,Medium
+PID-0006,41,Male,Injury,160,85,37.0,None,Medium
+PID-0007,67,Male,Headache,111,67,36.9,Hypertension,Low
+PID-0008,6,Female,Headache,122,75,38.5,Hypertension,Medium
+PID-0009,10,Female,Injury,92,64,37.6,Hypertension,Low
+PID-0010,76,Female,Headache,98,67,36.9,None,Low
+PID-0011,42,Male,Fever,130,102,39.1,Heart Disease,High
+PID-0012,10,Female,Breathlessness,117,68,36.4,None,High
+PID-0013,16,Male,Fever,168,119,37.6,Heart Disease,High
+PID-0014,87,Female,Headache,151,89,38.1,Heart Disease,Medium
+PID-0015,78,Female,Chest Pain,99,110,39.9,Asthma,High
+PID-0016,42,Male,Headache,174,65,38.1,None,High
+PID-0017,71,Female,Fever,169,89,38.3,None,High
+PID-0018,54,Male,Chest Pain,125,95,39.2,Asthma,High
+PID-0019,3,Female,Breathlessness,169,82,36.3,Asthma,High
+PID-0020,43,Female,Chest Pain,172,103,39.9,Heart Disease,High
+PID-0021,21,Male,Chest Pain,160,108,37.8,Diabetes,High
+PID-0022,41,Male,Chest Pain,127,96,39.8,Heart Disease,High
+PID-0023,76,Female,Chest Pain,174,90,36.8,None,High
+PID-0024,51,Female,Fever,120,78,36.9,None,Low
+PID-0025,57,Female,Headache,114,69,37.3,Heart Disease,Low
+PID-0026,63,Male,Headache,167,87,37.0,None,High
+PID-0027,56,Male,Injury,128,125,37.0,Heart Disease,High
+PID-0028,49,Male,Chest Pain,139,76,39.8,Diabetes,High
+PID-0029,42,Female,Breathlessness,163,72,39.1,None,High
+PID-0030,13,Female,Breathlessness,104,90,38.4,None,High
+PID-0031,81,Female,Fever,103,127,36.3,Heart Disease,High
+PID-0032,2,Female,Fever,162,93,38.3,None,High
+PID-0033,88,Male,Fever,90,94,37.5,Hypertension,Low
+PID-0034,61,Female,Fever,145,65,37.5,Diabetes,Medium
+PID-0035,42,Female,Breathlessness,106,73,39.5,Hypertension,High
+PID-0036,47,Male,Chest Pain,144,90,38.3,Hypertension,High
+PID-0037,80,Female,Breathlessness,171,63,38.5,Diabetes,High
+PID-0038,25,Male,Fever,139,75,37.4,Hypertension,Low
+PID-0039,36,Female,Breathlessness,123,102,38.9,Diabetes,High
+PID-0040,87,Male,Headache,136,78,39.2,None,High
+PID-0041,13,Female,Breathlessness,156,63,37.6,Hypertension,High
+PID-0042,13,Female,Injury,95,83,37.8,None,Low
+PID-0043,61,Male,Breathlessness,133,110,39.3,Hypertension,High
+PID-0044,7,Female,Fever,173,107,37.5,Hypertension,High
+PID-0045,22,Female,Breathlessness,153,94,36.6,Diabetes,High
+PID-0046,56,Female,Headache,129,73,36.3,Heart Disease,Low
+PID-0047,44,Female,Chest Pain,173,89,39.7,Heart Disease,High
+PID-0048,46,Female,Chest Pain,96,68,39.6,Heart Disease,High
+PID-0049,69,Female,Breathlessness,131,123,39.4,Diabetes,High
+PID-0050,19,Female,Fever,103,102,36.8,None,Low
+PID-0051,19,Female,Injury,175,75,39.4,Hypertension,High
+PID-0052,14,Male,Fever,159,72,37.9,Asthma,Medium
+PID-0053,53,Male,Headache,164,123,37.0,None,High
+PID-0054,74,Female,Fever,155,87,36.5,Heart Disease,Medium
+PID-0055,45,Male,Chest Pain,103,65,38.5,Hypertension,High
+PID-0056,62,Female,Chest Pain,140,121,37.4,None,High
+PID-0057,38,Male,Chest Pain,97,92,36.7,Diabetes,High
+PID-0058,67,Female,Breathlessness,171,66,37.4,Diabetes,High
+PID-0059,61,Female,Injury,121,127,38.2,Hypertension,High
+PID-0060,5,Male,Injury,156,120,37.3,None,High
+PID-0061,19,Male,Fever,163,90,38.1,None,High
+PID-0062,28,Female,Headache,110,61,39.4,Hypertension,High
+PID-0063,38,Male,Fever,91,78,36.9,Heart Disease,Low
+PID-0064,23,Male,Injury,168,111,37.7,Hypertension,High
+PID-0065,9,Male,Fever,156,91,37.7,None,Medium
+PID-0066,12,Male,Headache,115,85,36.1,Hypertension,Low
+PID-0067,39,Male,Headache,132,107,36.4,Asthma,Low
+PID-0068,71,Female,Headache,95,75,40.0,Asthma,High
+PID-0069,13,Female,Chest Pain,142,85,36.7,Asthma,High
+PID-0070,47,Female,Fever,150,95,39.0,Heart Disease,Medium
+PID-0071,61,Male,Injury,136,62,39.6,Hypertension,High
+PID-0072,76,Female,Breathlessness,120,113,38.1,None,High
+PID-0073,85,Female,Headache,152,81,39.8,Diabetes,High
+PID-0074,84,Male,Breathlessness,133,119,39.6,Asthma,High
+PID-0075,87,Male,Injury,154,119,37.8,None,High
+PID-0076,17,Male,Breathlessness,114,125,38.1,None,High
+PID-0077,50,Male,Headache,113,61,36.3,Diabetes,Low
+PID-0078,47,Female,Chest Pain,93,61,39.8,Asthma,High
+PID-0079,17,Female,Breathlessness,155,68,39.2,Diabetes,High
+PID-0080,81,Female,Injury,141,127,37.7,None,High
+PID-0081,57,Male,Injury,144,91,36.7,Hypertension,Medium
+PID-0082,56,Male,Breathlessness,126,73,36.4,Heart Disease,High
+PID-0083,81,Male,Chest Pain,137,115,39.4,Diabetes,High
+PID-0084,80,Female,Chest Pain,123,89,38.8,Hypertension,High
+PID-0085,37,Female,Injury,147,60,39.2,None,High
+PID-0086,78,Female,Injury,123,116,38.0,Hypertension,High
+PID-0087,58,Male,Headache,99,110,39.3,Asthma,High
+PID-0088,17,Male,Injury,129,117,39.5,Diabetes,High
+PID-0089,28,Female,Injury,92,122,39.3,Asthma,High
+PID-0090,17,Female,Fever,90,123,39.0,Heart Disease,High
+PID-0091,5,Female,Headache,168,102,38.8,None,High
+PID-0092,48,Female,Breathlessness,103,110,37.0,Hypertension,High
+PID-0093,15,Male,Breathlessness,168,71,36.9,Heart Disease,High
+PID-0094,16,Female,Chest Pain,162,61,38.7,Asthma,High
+PID-0095,27,Female,Headache,175,91,36.4,Heart Disease,High
+PID-0096,50,Male,Chest Pain,99,111,36.6,Heart Disease,High
+PID-0097,72,Female,Chest Pain,146,97,37.9,Hypertension,High
+PID-0098,13,Male,Fever,109,88,37.5,Hypertension,Low
+PID-0099,4,Male,Injury,174,113,39.1,Heart Disease,High
+PID-0100,63,Female,Chest Pain,93,100,39.7,Heart Disease,High
+PID-0101,66,Female,Breathlessness,169,102,36.9,Hypertension,High
+PID-0102,21,Male,Breathlessness,130,128,38.0,Heart Disease,High
+PID-0103,48,Female,Injury,158,100,39.9,Diabetes,High
+PID-0104,81,Female,Breathlessness,115,88,38.7,Diabetes,High
+PID-0105,6,Male,Chest Pain,143,97,39.1,Diabetes,High
+PID-0106,71,Female,Headache,146,81,37.3,Diabetes,Medium
+PID-0107,31,Female,Fever,153,128,36.8,Asthma,High
+PID-0108,73,Male,Chest Pain,141,92,36.5,Asthma,High
+PID-0109,1,Female,Breathlessness,93,73,38.6,Asthma,High
+PID-0110,78,Female,Headache,154,115,37.1,Heart Disease,High
+PID-0111,65,Male,Fever,106,112,37.5,None,High
+PID-0112,29,Male,Injury,167,129,36.8,Asthma,High
+PID-0113,41,Female,Breathlessness,144,113,37.2,Heart Disease,High
+PID-0114,14,Female,Fever,156,96,36.0,None,Medium
+PID-0115,76,Female,Chest Pain,115,126,39.9,Diabetes,High
+PID-0116,79,Female,Headache,136,95,37.9,Hypertension,Low
+PID-0117,68,Female,Chest Pain,152,73,37.1,Hypertension,High
+PID-0118,8,Female,Injury,126,110,38.6,Heart Disease,Medium
+PID-0119,63,Female,Breathlessness,139,64,39.4,Hypertension,High
+PID-0120,37,Female,Headache,174,106,37.6,Diabetes,High
+PID-0121,77,Female,Headache,100,69,37.2,Hypertension,Low
+PID-0122,82,Female,Headache,155,120,38.9,Hypertension,High
+PID-0123,40,Male,Chest Pain,121,61,37.5,Hypertension,High
+PID-0124,1,Male,Breathlessness,119,92,39.9,Hypertension,High
+PID-0125,36,Female,Breathlessness,119,126,37.2,Heart Disease,High
+PID-0126,49,Male,Breathlessness,171,65,39.7,Heart Disease,High
+PID-0127,18,Female,Injury,150,117,37.1,Asthma,High
+PID-0128,29,Male,Breathlessness,156,69,38.4,None,High
+PID-0129,40,Female,Injury,165,130,36.9,Heart Disease,High
+PID-0130,70,Male,Injury,176,72,38.9,None,High
+PID-0131,60,Female,Chest Pain,169,98,36.7,Hypertension,High
+PID-0132,90,Female,Chest Pain,117,114,36.4,None,High
+PID-0133,46,Female,Fever,115,100,37.8,Asthma,Low
+PID-0134,90,Female,Chest Pain,112,80,37.5,None,High
+PID-0135,20,Female,Headache,99,123,37.3,Heart Disease,High
+PID-0136,55,Male,Headache,136,81,39.6,None,High
+PID-0137,51,Female,Chest Pain,125,111,36.1,Diabetes,High
+PID-0138,9,Female,Injury,138,91,36.8,Hypertension,Low
+PID-0139,74,Female,Breathlessness,126,105,36.5,Heart Disease,High
+PID-0140,78,Male,Breathlessness,144,64,39.7,Heart Disease,High
+PID-0141,3,Male,Chest Pain,114,109,39.5,Hypertension,High
+PID-0142,3,Male,Fever,131,71,38.7,Hypertension,Medium
+PID-0143,20,Male,Headache,179,99,38.2,Heart Disease,High
+PID-0144,37,Female,Headache,118,109,36.4,Asthma,Low
+PID-0145,1,Female,Injury,163,104,39.4,Diabetes,High
+PID-0146,50,Male,Chest Pain,97,72,37.1,Diabetes,High
+PID-0147,20,Male,Injury,128,93,37.5,Asthma,Low
+PID-0148,59,Male,Fever,129,96,39.3,Asthma,High
+PID-0149,69,Male,Chest Pain,121,96,39.2,Asthma,High
+PID-0150,19,Female,Breathlessness,151,91,37.7,Hypertension,High
+PID-0151,78,Male,Fever,143,114,36.8,Heart Disease,High
+PID-0152,44,Female,Headache,174,64,37.6,Hypertension,High
+PID-0153,76,Male,Fever,123,97,38.8,Asthma,Medium
+PID-0154,22,Male,Fever,105,83,39.3,Hypertension,High
+PID-0155,8,Male,Headache,103,60,37.5,Hypertension,Low
+PID-0156,86,Female,Headache,155,62,37.9,None,Medium
+PID-0157,82,Female,Headache,171,86,37.6,Heart Disease,High
+PID-0158,40,Male,Fever,179,110,37.3,Hypertension,High
+PID-0159,81,Female,Chest Pain,137,63,39.3,Diabetes,High
+PID-0160,50,Male,Chest Pain,112,61,39.6,Diabetes,High
+PID-0161,10,Male,Breathlessness,102,115,39.2,Asthma,High
+PID-0162,11,Female,Breathlessness,121,113,38.2,None,High
+PID-0163,8,Male,Headache,123,107,39.4,Asthma,High
+PID-0164,71,Female,Breathlessness,163,122,38.0,Diabetes,High
+PID-0165,61,Male,Breathlessness,130,99,37.7,None,High
+PID-0166,75,Male,Breathlessness,104,63,37.1,None,High
+PID-0167,31,Female,Breathlessness,165,101,38.1,Asthma,High
+PID-0168,31,Male,Headache,104,75,39.3,None,High
+PID-0169,49,Male,Chest Pain,148,96,40.0,Heart Disease,High
+PID-0170,78,Male,Chest Pain,137,64,36.2,Heart Disease,High
+PID-0171,39,Female,Breathlessness,168,94,38.8,None,High
+PID-0172,89,Male,Chest Pain,167,103,37.7,Hypertension,High
+PID-0173,88,Male,Chest Pain,164,93,38.9,None,High
+PID-0174,57,Male,Fever,94,87,37.4,Diabetes,Low
+PID-0175,24,Male,Chest Pain,144,88,37.7,Diabetes,High
+PID-0176,61,Female,Headache,125,105,38.2,Heart Disease,Medium
+PID-0177,44,Female,Headache,177,101,37.7,Heart Disease,High
+PID-0178,2,Female,Chest Pain,149,62,38.8,Diabetes,High
+PID-0179,61,Male,Fever,90,123,39.2,Asthma,High
+PID-0180,6,Male,Injury,97,95,36.7,Diabetes,Low
+PID-0181,50,Female,Fever,170,73,38.2,Hypertension,High
+PID-0182,4,Female,Chest Pain,111,112,38.9,None,High
+PID-0183,81,Female,Headache,153,114,38.5,Heart Disease,High
+PID-0184,29,Female,Chest Pain,152,67,37.9,Asthma,High
+PID-0185,77,Female,Injury,116,99,38.6,Asthma,Medium
+PID-0186,52,Male,Chest Pain,122,87,38.4,Heart Disease,High
+PID-0187,86,Female,Injury,160,105,36.5,Diabetes,Medium
+PID-0188,5,Female,Breathlessness,91,107,37.3,Asthma,High
+PID-0189,57,Female,Fever,158,68,38.2,None,Medium
+PID-0190,53,Male,Fever,114,95,38.3,Heart Disease,Medium
+PID-0191,37,Female,Breathlessness,163,64,37.7,Heart Disease,High
+PID-0192,41,Female,Breathlessness,101,81,38.1,Heart Disease,High
+PID-0193,41,Male,Breathlessness,144,98,39.9,Hypertension,High
+PID-0194,47,Male,Injury,110,112,36.2,Hypertension,High
+PID-0195,79,Male,Fever,168,120,39.5,Heart Disease,High
+PID-0196,31,Female,Headache,158,90,39.1,Hypertension,High
+PID-0197,33,Male,Breathlessness,155,96,36.5,Hypertension,High
+PID-0198,17,Male,Injury,175,116,40.0,None,High
+PID-0199,3,Male,Breathlessness,168,114,38.2,Asthma,High
+PID-0200,11,Male,Chest Pain,154,101,39.0,Asthma,High
+PID-0201,3,Female,Fever,142,128,36.4,Asthma,High
+PID-0202,11,Male,Headache,136,84,37.2,Heart Disease,Low
+PID-0203,87,Female,Chest Pain,129,112,37.2,Diabetes,High
+PID-0204,28,Female,Injury,136,70,37.9,Hypertension,Low
+PID-0205,32,Male,Breathlessness,143,107,37.9,Heart Disease,High
+PID-0206,5,Male,Injury,167,116,39.1,Diabetes,High
+PID-0207,79,Male,Chest Pain,147,116,38.8,Heart Disease,High
+PID-0208,24,Male,Injury,97,79,37.5,Diabetes,Low
+PID-0209,56,Male,Breathlessness,93,123,38.3,Asthma,High
+PID-0210,29,Male,Chest Pain,113,103,39.0,Hypertension,High
+PID-0211,84,Female,Headache,111,72,38.9,Heart Disease,Medium
+PID-0212,60,Female,Breathlessness,110,105,39.7,Heart Disease,High
+PID-0213,63,Female,Headache,129,103,39.7,Asthma,High
+PID-0214,55,Female,Headache,146,100,37.5,Asthma,Medium
+PID-0215,3,Female,Breathlessness,93,64,37.4,Hypertension,High
+PID-0216,58,Female,Fever,137,115,37.9,Asthma,High
+PID-0217,89,Female,Chest Pain,139,62,37.5,Asthma,High
+PID-0218,5,Male,Headache,141,82,36.5,Hypertension,Medium
+PID-0219,10,Female,Injury,114,113,38.6,Hypertension,High
+PID-0220,59,Female,Headache,124,107,39.0,Hypertension,Medium
+PID-0221,86,Male,Fever,139,81,36.8,Asthma,Low
+PID-0222,33,Male,Headache,159,112,37.7,Diabetes,High
+PID-0223,68,Male,Headache,131,72,38.4,Hypertension,Medium
+PID-0224,28,Female,Chest Pain,131,76,37.9,Hypertension,High
+PID-0225,55,Female,Fever,153,80,38.8,Asthma,Medium
+PID-0226,21,Female,Breathlessness,99,85,37.8,Heart Disease,High
+PID-0227,17,Male,Breathlessness,160,85,36.4,Heart Disease,High
+PID-0228,56,Female,Chest Pain,97,65,39.5,Asthma,High
+PID-0229,89,Male,Fever,153,110,38.5,None,Medium
+PID-0230,36,Female,Headache,99,113,39.2,Asthma,High
+PID-0231,69,Female,Injury,152,118,37.7,None,High
+PID-0232,38,Male,Chest Pain,139,95,36.6,Diabetes,High
+PID-0233,26,Female,Fever,95,100,37.4,Asthma,Low
+PID-0234,81,Male,Breathlessness,101,91,39.8,Hypertension,High
+PID-0235,76,Male,Chest Pain,127,114,38.5,Heart Disease,High
+PID-0236,77,Male,Fever,119,79,37.3,None,Low
+PID-0237,52,Female,Fever,163,79,38.7,None,High
+PID-0238,57,Female,Chest Pain,99,110,36.3,Hypertension,High
+PID-0239,18,Male,Headache,175,80,39.5,None,High
+PID-0240,7,Male,Injury,104,95,36.4,Diabetes,Low
+PID-0241,82,Male,Fever,114,82,39.9,Heart Disease,High
+PID-0242,24,Female,Injury,93,121,36.3,Asthma,High
+PID-0243,12,Male,Headache,115,69,38.1,Asthma,Medium
+PID-0244,12,Female,Breathlessness,145,122,38.7,Asthma,High
+PID-0245,69,Female,Headache,171,63,39.8,Hypertension,High
+PID-0246,5,Female,Chest Pain,95,126,37.2,None,High
+PID-0247,71,Female,Fever,135,75,39.0,Heart Disease,Medium
+PID-0248,90,Female,Headache,123,128,36.7,Asthma,High
+PID-0249,41,Female,Fever,156,81,36.8,Heart Disease,Medium
+PID-0250,26,Female,Headache,98,102,39.9,None,High
+PID-0251,66,Male,Fever,94,64,39.6,Asthma,High
+PID-0252,53,Male,Breathlessness,129,116,39.7,None,High
+PID-0253,32,Female,Fever,173,79,39.6,Hypertension,High
+PID-0254,29,Female,Breathlessness,100,128,36.7,Heart Disease,High
+PID-0255,62,Male,Injury,140,127,36.0,None,High
+PID-0256,45,Male,Headache,114,95,37.0,Diabetes,Low
+PID-0257,90,Male,Chest Pain,102,95,36.3,Asthma,High
+PID-0258,24,Male,Breathlessness,112,75,39.5,Hypertension,High
+PID-0259,64,Female,Fever,133,109,36.7,Diabetes,Low
+PID-0260,24,Male,Headache,138,118,38.7,Asthma,High
+PID-0261,69,Female,Headache,113,124,39.1,None,High
+PID-0262,21,Female,Fever,94,98,38.1,Hypertension,Medium
+PID-0263,27,Male,Fever,117,64,38.1,Heart Disease,Medium
+PID-0264,29,Male,Breathlessness,124,97,37.7,None,High
+PID-0265,39,Female,Fever,125,100,39.5,Asthma,High
+PID-0266,68,Female,Breathlessness,164,91,37.7,Diabetes,High
+PID-0267,52,Male,Headache,99,82,39.8,Heart Disease,High
+PID-0268,8,Male,Fever,122,92,38.6,Diabetes,Medium
+PID-0269,58,Male,Injury,167,80,37.1,Heart Disease,High
+PID-0270,8,Female,Chest Pain,126,115,37.3,Asthma,High
+PID-0271,6,Male,Chest Pain,145,114,38.4,Heart Disease,High
+PID-0272,39,Male,Headache,137,127,39.3,Hypertension,High
+PID-0273,57,Male,Headache,131,101,37.9,None,Low
+PID-0274,23,Male,Breathlessness,112,66,36.8,Heart Disease,High
+PID-0275,1,Male,Injury,100,118,37.6,Hypertension,High
+PID-0276,21,Male,Breathlessness,178,88,36.4,Asthma,High
+PID-0277,36,Male,Chest Pain,113,96,37.0,None,High
+PID-0278,35,Female,Injury,157,119,39.1,None,High
+PID-0279,41,Male,Fever,168,100,38.3,Diabetes,High
+PID-0280,84,Female,Headache,159,128,37.9,Asthma,High
+PID-0281,32,Female,Chest Pain,104,103,39.8,Diabetes,High
+PID-0282,66,Female,Fever,134,123,36.4,Hypertension,High
+PID-0283,34,Female,Breathlessness,161,84,38.7,Hypertension,High
+PID-0284,72,Male,Chest Pain,145,76,37.2,Diabetes,High
+PID-0285,85,Female,Breathlessness,132,113,36.0,None,High
+PID-0286,71,Female,Chest Pain,90,61,37.8,Heart Disease,High
+PID-0287,19,Female,Chest Pain,152,93,38.1,Heart Disease,High
+PID-0288,31,Male,Injury,135,122,37.3,Diabetes,High
+PID-0289,83,Female,Breathlessness,93,106,38.1,Diabetes,High
+PID-0290,44,Female,Breathlessness,130,110,36.6,None,High
+PID-0291,31,Female,Headache,116,93,36.2,None,Low
+PID-0292,30,Female,Chest Pain,143,119,37.8,Heart Disease,High
+PID-0293,41,Female,Fever,115,121,37.9,Hypertension,High
+PID-0294,31,Male,Chest Pain,139,92,37.3,Diabetes,High
+PID-0295,50,Male,Breathlessness,104,105,37.7,None,High
+PID-0296,64,Female,Injury,158,129,39.2,Heart Disease,High
+PID-0297,54,Male,Fever,130,112,36.0,Hypertension,High
+PID-0298,7,Female,Chest Pain,127,100,38.4,Asthma,High
+PID-0299,84,Female,Chest Pain,141,125,38.2,None,High
+PID-0300,1,Female,Fever,159,113,36.1,Asthma,High
+PID-0301,2,Male,Headache,161,122,38.9,Hypertension,High
+PID-0302,57,Male,Injury,139,102,39.4,None,High
+PID-0303,30,Female,Breathlessness,95,82,36.5,Asthma,High
+PID-0304,53,Female,Chest Pain,117,89,39.5,Heart Disease,High
+PID-0305,62,Female,Fever,94,120,39.1,Heart Disease,High
+PID-0306,13,Male,Breathlessness,169,76,38.3,Diabetes,High
+PID-0307,45,Male,Headache,122,63,38.7,None,Medium
+PID-0308,15,Female,Injury,164,61,38.7,None,High
+PID-0309,46,Male,Headache,133,130,36.7,None,High
+PID-0310,2,Female,Injury,151,128,39.3,None,High
+PID-0311,26,Female,Chest Pain,111,113,38.9,Hypertension,High
+PID-0312,90,Male,Breathlessness,146,105,37.8,Asthma,High
+PID-0313,90,Female,Injury,175,127,39.5,Hypertension,High
+PID-0314,14,Male,Chest Pain,137,106,38.5,Heart Disease,High
+PID-0315,3,Male,Breathlessness,143,117,36.5,Diabetes,High
+PID-0316,36,Male,Breathlessness,105,77,39.8,Diabetes,High
+PID-0317,13,Male,Chest Pain,141,121,36.8,Diabetes,High
+PID-0318,71,Female,Injury,176,124,36.3,Asthma,High
+PID-0319,46,Male,Chest Pain,178,120,37.0,Asthma,High
+PID-0320,82,Female,Chest Pain,110,93,38.0,None,High
+PID-0321,16,Female,Injury,100,95,37.1,Heart Disease,Low
+PID-0322,49,Male,Chest Pain,109,88,39.8,Heart Disease,High
+PID-0323,32,Female,Breathlessness,165,81,36.8,Diabetes,High
+PID-0324,15,Female,Chest Pain,146,112,37.7,Diabetes,High
+PID-0325,56,Male,Injury,125,121,38.4,Asthma,High
+PID-0326,76,Female,Headache,163,73,38.9,None,High
+PID-0327,33,Female,Fever,133,79,36.8,Heart Disease,Low
+PID-0328,56,Female,Injury,95,66,39.6,None,High
+PID-0329,68,Male,Chest Pain,150,62,39.7,Diabetes,High
+PID-0330,7,Male,Headache,150,125,37.5,None,High
+PID-0331,71,Female,Breathlessness,131,86,36.5,None,High
+PID-0332,60,Female,Injury,149,123,38.2,Diabetes,High
+PID-0333,40,Female,Headache,170,100,36.4,Asthma,High
+PID-0334,65,Male,Fever,133,106,36.3,Asthma,Low
+PID-0335,72,Female,Breathlessness,134,65,36.3,None,High
+PID-0336,85,Male,Breathlessness,164,105,36.9,Hypertension,High
+PID-0337,51,Male,Chest Pain,116,61,37.9,Hypertension,High
+PID-0338,39,Female,Injury,165,74,36.6,Heart Disease,High
+PID-0339,85,Female,Headache,177,123,37.8,None,High
+PID-0340,89,Female,Breathlessness,150,91,36.4,Heart Disease,High
+PID-0341,61,Male,Headache,96,126,36.4,Asthma,High
+PID-0342,83,Male,Fever,167,63,39.0,Asthma,High
+PID-0343,65,Male,Chest Pain,167,128,36.4,Heart Disease,High
+PID-0344,46,Female,Chest Pain,157,121,38.9,None,High
+PID-0345,32,Male,Headache,95,120,38.7,Asthma,High
+PID-0346,41,Female,Injury,157,95,39.6,Hypertension,High
+PID-0347,60,Female,Chest Pain,140,66,39.0,Asthma,High
+PID-0348,58,Male,Breathlessness,130,82,37.0,Asthma,High
+PID-0349,28,Female,Headache,107,85,37.7,Diabetes,Low
+PID-0350,86,Female,Fever,132,97,37.3,Hypertension,Low
+PID-0351,72,Male,Chest Pain,119,60,40.0,Asthma,High
+PID-0352,57,Male,Injury,125,72,39.1,None,High
+PID-0353,84,Male,Breathlessness,153,67,39.9,Diabetes,High
+PID-0354,63,Female,Chest Pain,132,68,38.1,Heart Disease,High
+PID-0355,24,Male,Injury,156,61,36.2,Heart Disease,Medium
+PID-0356,34,Female,Chest Pain,162,64,37.8,Hypertension,High
+PID-0357,11,Male,Headache,140,91,37.6,Asthma,Medium
+PID-0358,15,Male,Breathlessness,113,66,38.8,Asthma,High
+PID-0359,57,Male,Breathlessness,136,124,37.9,Heart Disease,High
+PID-0360,54,Female,Injury,92,83,37.7,Asthma,Low
+PID-0361,16,Male,Headache,127,116,38.9,Hypertension,High
+PID-0362,19,Male,Breathlessness,128,65,39.5,Asthma,High
+PID-0363,85,Female,Breathlessness,172,118,37.4,Asthma,High
+PID-0364,38,Female,Breathlessness,128,107,38.0,Heart Disease,High
+PID-0365,61,Female,Chest Pain,102,78,39.6,None,High
+PID-0366,32,Female,Injury,96,111,36.0,Heart Disease,High
+PID-0367,75,Female,Fever,177,112,36.3,Hypertension,High
+PID-0368,72,Female,Injury,117,67,36.3,Hypertension,Low
+PID-0369,79,Male,Headache,161,94,38.3,Asthma,High
+PID-0370,57,Male,Injury,116,104,39.1,Diabetes,High
+PID-0371,35,Male,Breathlessness,143,118,36.3,None,High
+PID-0372,49,Male,Headache,167,125,39.6,Asthma,High
+PID-0373,4,Female,Headache,130,85,39.9,None,High
+PID-0374,31,Male,Injury,120,85,39.1,None,High
+PID-0375,32,Female,Injury,176,126,36.0,Diabetes,High
+PID-0376,44,Male,Chest Pain,155,86,39.2,Heart Disease,High
+PID-0377,50,Female,Fever,101,99,37.4,Heart Disease,Low
+PID-0378,49,Male,Breathlessness,114,73,36.3,Heart Disease,High
+PID-0379,19,Male,Breathlessness,101,114,39.4,Heart Disease,High
+PID-0380,25,Male,Fever,152,109,39.6,Hypertension,High
+PID-0381,21,Male,Injury,90,122,38.0,Diabetes,High
+PID-0382,55,Female,Breathlessness,99,62,39.9,Hypertension,High
+PID-0383,44,Male,Breathlessness,94,115,36.5,Heart Disease,High
+PID-0384,47,Female,Fever,109,62,37.1,Hypertension,Low
+PID-0385,23,Male,Breathlessness,105,123,36.2,Heart Disease,High
+PID-0386,23,Female,Headache,152,94,36.1,None,Medium
+PID-0387,83,Male,Injury,119,72,36.6,None,Low
+PID-0388,30,Female,Chest Pain,142,65,38.1,Hypertension,High
+PID-0389,89,Male,Breathlessness,94,89,39.3,Diabetes,High
+PID-0390,66,Male,Injury,111,128,38.6,Heart Disease,High
+PID-0391,28,Female,Breathlessness,124,119,39.2,Asthma,High
+PID-0392,47,Male,Chest Pain,122,122,39.0,Hypertension,High
+PID-0393,89,Female,Injury,92,112,36.7,Diabetes,High
+PID-0394,59,Female,Headache,172,72,36.4,Hypertension,High
+PID-0395,86,Female,Headache,137,100,37.8,Asthma,Low
+PID-0396,50,Male,Breathlessness,107,122,38.8,None,High
+PID-0397,6,Male,Fever,135,93,36.9,None,Low
+PID-0398,82,Female,Headache,127,82,39.6,Heart Disease,High
+PID-0399,85,Female,Breathlessness,133,89,39.1,Heart Disease,High
+PID-0400,67,Male,Fever,158,60,39.7,Hypertension,High
+PID-0401,39,Female,Headache,111,82,36.7,Hypertension,Low
+PID-0402,8,Male,Chest Pain,109,78,39.7,Asthma,High
+PID-0403,9,Female,Injury,97,105,39.0,Diabetes,Medium
+PID-0404,72,Male,Headache,142,79,38.1,Heart Disease,Medium
+PID-0405,53,Female,Headache,104,73,36.2,Asthma,Low
+PID-0406,17,Female,Headache,165,87,36.3,Heart Disease,High
+PID-0407,42,Male,Headache,172,92,38.9,Heart Disease,High
+PID-0408,13,Female,Breathlessness,132,97,39.6,None,High
+PID-0409,66,Female,Headache,133,62,37.1,Heart Disease,Low
+PID-0410,7,Female,Headache,100,104,39.6,Diabetes,High
+PID-0411,81,Male,Headache,166,101,36.0,Hypertension,High
+PID-0412,84,Female,Fever,111,87,39.1,Hypertension,High
+PID-0413,20,Female,Fever,152,66,38.3,Asthma,Medium
+PID-0414,36,Female,Fever,179,73,37.1,Diabetes,High
+PID-0415,19,Male,Breathlessness,179,71,37.2,Asthma,High
+PID-0416,49,Female,Headache,114,101,40.0,Heart Disease,High
+PID-0417,88,Female,Fever,134,84,38.7,Hypertension,Medium
+PID-0418,90,Male,Chest Pain,117,63,37.3,Diabetes,High
+PID-0419,27,Male,Injury,105,80,39.8,Heart Disease,High
+PID-0420,3,Female,Chest Pain,171,102,39.8,None,High
+PID-0421,25,Male,Fever,176,82,37.2,None,High
+PID-0422,59,Male,Breathlessness,145,94,36.8,Hypertension,High
+PID-0423,24,Female,Headache,101,123,36.6,None,High
+PID-0424,63,Female,Breathlessness,128,118,37.6,Hypertension,High
+PID-0425,25,Female,Headache,136,116,40.0,Diabetes,High
+PID-0426,26,Female,Injury,108,106,37.0,None,Low
+PID-0427,14,Male,Fever,147,108,37.2,None,Medium
+PID-0428,38,Male,Fever,154,109,39.0,None,Medium
+PID-0429,56,Male,Chest Pain,105,112,37.1,None,High
+PID-0430,44,Female,Chest Pain,128,119,36.4,None,High
+PID-0431,56,Male,Fever,130,81,36.8,Diabetes,Low
+PID-0432,71,Female,Chest Pain,141,117,38.2,Heart Disease,High
+PID-0433,41,Female,Breathlessness,99,81,37.6,Asthma,High
+PID-0434,37,Male,Breathlessness,137,82,38.7,Heart Disease,High
+PID-0435,75,Male,Headache,124,79,39.4,Asthma,High
+PID-0436,7,Female,Chest Pain,164,114,39.3,Diabetes,High
+PID-0437,67,Female,Fever,93,78,39.4,Hypertension,High
+PID-0438,72,Female,Injury,157,122,37.4,Asthma,High
+PID-0439,83,Male,Injury,94,94,39.3,Diabetes,High
+PID-0440,13,Female,Chest Pain,107,69,39.2,Diabetes,High
+PID-0441,9,Male,Chest Pain,117,116,36.6,Diabetes,High
+PID-0442,9,Female,Breathlessness,178,86,37.9,Diabetes,High
+PID-0443,61,Female,Injury,180,95,38.6,None,High
+PID-0444,26,Female,Fever,101,95,37.5,Asthma,Low
+PID-0445,36,Female,Injury,91,86,39.5,Heart Disease,High
+PID-0446,35,Male,Breathlessness,154,86,38.9,Hypertension,High
+PID-0447,60,Female,Headache,172,60,39.7,None,High
+PID-0448,67,Female,Breathlessness,157,76,37.2,Heart Disease,High
+PID-0449,65,Male,Injury,169,74,38.0,Asthma,High
+PID-0450,87,Female,Injury,98,119,36.0,Asthma,High
+PID-0451,64,Female,Fever,125,128,36.6,None,High
+PID-0452,69,Male,Chest Pain,109,98,39.7,None,High
+PID-0453,31,Female,Fever,99,126,38.9,Asthma,High
+PID-0454,53,Female,Injury,97,78,37.9,Diabetes,Low
+PID-0455,24,Male,Fever,127,124,38.3,Asthma,High
+PID-0456,67,Female,Chest Pain,94,102,37.4,Hypertension,High
+PID-0457,48,Male,Headache,125,88,37.2,Asthma,Low
+PID-0458,72,Male,Headache,106,105,39.1,Asthma,High
+PID-0459,28,Female,Chest Pain,155,73,39.3,None,High
+PID-0460,74,Male,Chest Pain,103,76,36.1,Heart Disease,High
+PID-0461,74,Male,Breathlessness,168,130,39.2,None,High
+PID-0462,66,Female,Chest Pain,166,67,39.7,Hypertension,High
+PID-0463,26,Female,Headache,99,115,39.8,None,High
+PID-0464,81,Male,Headache,100,84,38.8,Asthma,Medium
+PID-0465,42,Male,Headache,143,88,37.2,Asthma,Medium
+PID-0466,83,Female,Fever,166,82,40.0,Heart Disease,High
+PID-0467,16,Male,Breathlessness,140,127,38.3,Diabetes,High
+PID-0468,70,Male,Breathlessness,131,92,38.6,Diabetes,High
+PID-0469,82,Female,Headache,146,114,39.9,Asthma,High
+PID-0470,48,Female,Fever,128,109,36.9,Hypertension,Low
+PID-0471,19,Male,Breathlessness,95,108,38.8,Asthma,High
+PID-0472,7,Female,Fever,140,119,36.2,Diabetes,High
+PID-0473,77,Male,Chest Pain,139,73,39.1,Heart Disease,High
+PID-0474,70,Male,Injury,125,117,39.3,Heart Disease,High
+PID-0475,65,Female,Fever,116,65,37.9,Heart Disease,Low
+PID-0476,25,Female,Chest Pain,131,113,39.8,Heart Disease,High
+PID-0477,36,Male,Fever,153,125,37.5,Hypertension,High
+PID-0478,75,Male,Chest Pain,91,101,39.5,Asthma,High
+PID-0479,90,Male,Breathlessness,177,99,36.2,Diabetes,High
+PID-0480,22,Male,Breathlessness,180,123,37.1,Hypertension,High
+PID-0481,6,Female,Chest Pain,171,126,39.4,Diabetes,High
+PID-0482,25,Female,Headache,110,121,37.6,None,High
+PID-0483,22,Male,Chest Pain,117,129,38.6,Asthma,High
+PID-0484,47,Male,Chest Pain,174,84,37.3,Hypertension,High
+PID-0485,25,Male,Breathlessness,128,84,37.4,Diabetes,High
+PID-0486,76,Male,Chest Pain,176,66,39.0,None,High
+PID-0487,86,Female,Headache,179,69,37.3,Asthma,High
+PID-0488,74,Male,Injury,155,62,38.0,Asthma,Medium
+PID-0489,84,Male,Breathlessness,164,65,37.8,Diabetes,High
+PID-0490,47,Male,Injury,149,108,36.2,Hypertension,Medium
+PID-0491,26,Female,Injury,159,103,38.1,Heart Disease,Medium
+PID-0492,87,Female,Chest Pain,176,112,37.8,None,High
+PID-0493,61,Female,Chest Pain,126,102,37.0,Asthma,High
+PID-0494,34,Male,Headache,132,66,36.7,Hypertension,Low
+PID-0495,3,Female,Injury,128,77,36.3,Hypertension,Low
+PID-0496,21,Male,Chest Pain,166,70,36.3,None,High
+PID-0497,80,Female,Breathlessness,98,75,37.4,Hypertension,High
+PID-0498,13,Male,Headache,151,99,39.2,None,High
+PID-0499,54,Female,Headache,158,129,38.4,Asthma,High
+PID-0500,11,Male,Breathlessness,93,60,39.8,Hypertension,High
+PID-0501,54,Male,Fever,110,99,37.5,Diabetes,Low
+PID-0502,36,Female,Headache,123,72,39.6,Diabetes,High
+PID-0503,8,Female,Headache,132,62,39.8,Asthma,High
+PID-0504,45,Female,Headache,168,109,37.6,Heart Disease,High
+PID-0505,1,Male,Breathlessness,144,106,39.8,Diabetes,High
+PID-0506,72,Male,Fever,167,71,37.9,Asthma,High
+PID-0507,34,Male,Chest Pain,122,104,37.9,Diabetes,High
+PID-0508,8,Female,Breathlessness,171,105,38.0,Heart Disease,High
+PID-0509,55,Female,Breathlessness,163,103,39.5,Asthma,High
+PID-0510,6,Female,Chest Pain,107,92,36.5,Hypertension,High
+PID-0511,36,Male,Headache,115,66,37.9,Heart Disease,Low
+PID-0512,16,Female,Chest Pain,170,114,39.3,Asthma,High
+PID-0513,51,Male,Breathlessness,140,128,37.0,Diabetes,High
+PID-0514,46,Male,Headache,173,72,37.8,Hypertension,High
+PID-0515,24,Male,Headache,166,74,37.8,Diabetes,High
+PID-0516,72,Male,Breathlessness,92,75,39.6,None,High
+PID-0517,13,Male,Fever,168,82,36.1,Diabetes,High
+PID-0518,18,Male,Fever,161,130,38.1,Diabetes,High
+PID-0519,58,Female,Chest Pain,166,113,39.9,Heart Disease,High
+PID-0520,30,Male,Headache,171,71,39.8,Diabetes,High
+PID-0521,87,Female,Breathlessness,148,78,36.3,Asthma,High
+PID-0522,84,Female,Breathlessness,152,93,38.3,Heart Disease,High
+PID-0523,29,Female,Breathlessness,93,62,36.6,Diabetes,High
+PID-0524,25,Female,Headache,133,105,38.6,Heart Disease,Medium
+PID-0525,52,Male,Injury,103,121,39.0,None,High
+PID-0526,63,Male,Chest Pain,171,99,37.9,Heart Disease,High
+PID-0527,35,Female,Injury,171,107,37.3,Hypertension,High
+PID-0528,32,Male,Fever,140,114,38.6,Diabetes,High
+PID-0529,54,Female,Headache,109,125,37.4,Hypertension,High
+PID-0530,3,Female,Fever,132,99,38.6,Diabetes,Medium
+PID-0531,19,Male,Headache,140,61,39.2,Diabetes,High
+PID-0532,64,Female,Injury,131,110,37.9,Heart Disease,Low
+PID-0533,75,Male,Chest Pain,115,80,40.0,Hypertension,High
+PID-0534,6,Female,Breathlessness,117,127,39.2,Asthma,High
+PID-0535,18,Male,Chest Pain,101,86,38.0,Heart Disease,High
+PID-0536,37,Male,Fever,97,101,37.0,Asthma,Low
+PID-0537,39,Female,Injury,135,69,37.1,Heart Disease,Low
+PID-0538,17,Male,Breathlessness,169,77,39.7,Asthma,High
+PID-0539,33,Female,Headache,161,106,39.8,None,High
+PID-0540,44,Male,Headache,128,69,39.7,Hypertension,High
+PID-0541,68,Female,Breathlessness,129,124,39.8,Asthma,High
+PID-0542,87,Female,Chest Pain,175,106,38.6,Diabetes,High
+PID-0543,72,Female,Headache,164,120,36.4,None,High
+PID-0544,43,Male,Breathlessness,177,72,36.6,None,High
+PID-0545,67,Female,Headache,173,77,37.8,Hypertension,High
+PID-0546,60,Male,Chest Pain,155,86,38.3,Diabetes,High
+PID-0547,67,Female,Injury,166,118,37.2,Diabetes,High
+PID-0548,42,Male,Chest Pain,93,107,37.6,Hypertension,High
+PID-0549,40,Female,Chest Pain,95,72,36.2,Asthma,High
+PID-0550,27,Female,Chest Pain,110,91,36.4,Diabetes,High
+PID-0551,57,Male,Fever,161,93,38.3,Diabetes,High
+PID-0552,6,Male,Breathlessness,143,89,36.7,Hypertension,High
+PID-0553,60,Male,Headache,111,71,39.9,Asthma,High
+PID-0554,34,Male,Injury,176,61,37.9,Asthma,High
+PID-0555,85,Male,Headache,126,114,37.1,Asthma,High
+PID-0556,22,Female,Headache,128,76,36.8,Heart Disease,Low
+PID-0557,86,Female,Fever,114,125,36.5,Heart Disease,High
+PID-0558,80,Male,Chest Pain,167,63,37.4,Asthma,High
+PID-0559,44,Male,Headache,94,95,38.0,Heart Disease,Medium
+PID-0560,56,Female,Breathlessness,137,91,37.8,Asthma,High
+PID-0561,17,Female,Chest Pain,154,116,38.0,Heart Disease,High
+PID-0562,51,Male,Breathlessness,132,99,39.2,None,High
+PID-0563,64,Female,Chest Pain,133,127,39.4,Hypertension,High
+PID-0564,7,Male,Breathlessness,157,72,37.8,None,High
+PID-0565,5,Female,Breathlessness,108,125,36.4,Hypertension,High
+PID-0566,39,Male,Breathlessness,155,71,37.0,Asthma,High
+PID-0567,31,Female,Injury,110,128,39.1,Heart Disease,High
+PID-0568,8,Female,Fever,157,95,38.7,Asthma,Medium
+PID-0569,60,Male,Chest Pain,172,72,39.8,Heart Disease,High
+PID-0570,30,Male,Fever,134,62,37.7,Hypertension,Low
+PID-0571,69,Female,Injury,144,64,39.6,Diabetes,High
+PID-0572,58,Female,Chest Pain,124,98,36.4,Hypertension,High
+PID-0573,35,Female,Chest Pain,101,99,37.7,Asthma,High
+PID-0574,58,Female,Headache,140,89,36.6,None,Medium
+PID-0575,57,Female,Fever,177,74,37.8,None,High
+PID-0576,10,Male,Injury,147,70,37.5,Diabetes,Medium
+PID-0577,58,Male,Breathlessness,146,127,39.5,None,High
+PID-0578,39,Male,Headache,162,70,37.0,Hypertension,High
+PID-0579,43,Male,Headache,126,94,38.7,Asthma,Medium
+PID-0580,64,Male,Chest Pain,175,86,36.5,Asthma,High
+PID-0581,74,Female,Chest Pain,165,81,39.8,Heart Disease,High
+PID-0582,75,Male,Fever,121,120,39.0,Hypertension,High
+PID-0583,79,Male,Injury,104,103,39.9,Asthma,High
+PID-0584,1,Female,Injury,150,78,36.6,Heart Disease,Medium
+PID-0585,44,Female,Injury,149,75,37.3,None,Medium
+PID-0586,43,Female,Headache,107,72,37.5,Heart Disease,Low
+PID-0587,60,Female,Injury,140,105,36.6,Diabetes,Medium
+PID-0588,56,Female,Chest Pain,157,85,39.7,Asthma,High
+PID-0589,50,Male,Headache,96,84,39.8,Asthma,High
+PID-0590,72,Female,Fever,128,126,37.0,Asthma,High
+PID-0591,75,Male,Headache,141,114,37.5,Diabetes,High
+PID-0592,17,Male,Fever,131,80,39.5,None,High
+PID-0593,28,Male,Injury,151,100,37.0,Diabetes,Medium
+PID-0594,52,Female,Headache,160,114,37.4,Hypertension,High
+PID-0595,2,Male,Breathlessness,176,90,38.8,None,High
+PID-0596,19,Male,Injury,150,87,36.7,None,Medium
+PID-0597,84,Female,Injury,161,103,37.2,None,High
+PID-0598,46,Female,Chest Pain,116,127,38.2,Diabetes,High
+PID-0599,29,Male,Chest Pain,99,105,37.3,Hypertension,High
+PID-0600,17,Female,Fever,168,78,36.7,Asthma,High
+PID-0601,35,Female,Injury,124,114,37.0,Diabetes,High
+PID-0602,43,Female,Chest Pain,168,110,37.3,Asthma,High
+PID-0603,25,Male,Breathlessness,143,88,36.4,Diabetes,High
+PID-0604,26,Female,Breathlessness,177,65,38.4,Hypertension,High
+PID-0605,39,Male,Fever,122,60,38.8,Diabetes,Medium
+PID-0606,11,Male,Chest Pain,172,120,37.9,Hypertension,High
+PID-0607,15,Male,Injury,172,107,36.5,Hypertension,High
+PID-0608,30,Female,Headache,116,81,37.7,None,Low
+PID-0609,34,Male,Injury,139,112,40.0,None,High
+PID-0610,72,Male,Fever,137,66,36.6,None,Low
+PID-0611,13,Male,Headache,97,104,38.0,Asthma,Medium
+PID-0612,37,Female,Headache,161,78,38.9,Asthma,High
+PID-0613,28,Male,Fever,124,119,37.9,Asthma,High
+PID-0614,73,Male,Fever,165,98,37.1,Diabetes,High
+PID-0615,31,Male,Chest Pain,108,85,38.2,Hypertension,High
+PID-0616,42,Female,Fever,158,76,37.7,Heart Disease,Medium
+PID-0617,16,Male,Headache,152,103,39.5,Heart Disease,High
+PID-0618,9,Male,Chest Pain,106,73,39.4,Heart Disease,High
+PID-0619,81,Female,Breathlessness,102,86,38.0,Diabetes,High
+PID-0620,44,Male,Chest Pain,174,124,37.1,None,High
+PID-0621,44,Male,Injury,117,62,38.1,None,Medium
+PID-0622,27,Female,Breathlessness,106,84,38.1,Asthma,High
+PID-0623,35,Male,Fever,163,69,37.1,Hypertension,High
+PID-0624,33,Female,Breathlessness,124,80,39.5,Heart Disease,High
+PID-0625,53,Male,Headache,138,128,38.8,Diabetes,High
+PID-0626,12,Male,Fever,122,73,39.1,None,High
+PID-0627,16,Female,Breathlessness,134,81,38.5,Heart Disease,High
+PID-0628,57,Female,Headache,144,111,39.5,Asthma,High
+PID-0629,83,Female,Chest Pain,112,63,38.9,None,High
+PID-0630,13,Female,Fever,143,76,38.8,Hypertension,Medium
+PID-0631,15,Male,Injury,91,94,38.0,Asthma,Medium
+PID-0632,13,Male,Chest Pain,164,104,38.2,Diabetes,High
+PID-0633,48,Female,Headache,137,83,38.5,Hypertension,Medium
+PID-0634,76,Female,Chest Pain,177,81,38.7,Diabetes,High
+PID-0635,25,Female,Fever,122,94,37.8,Heart Disease,Low
+PID-0636,70,Female,Fever,154,129,39.0,Hypertension,High
+PID-0637,18,Female,Injury,169,84,38.9,Asthma,High
+PID-0638,77,Female,Chest Pain,133,116,40.0,Asthma,High
+PID-0639,37,Male,Injury,141,105,39.9,Heart Disease,High
+PID-0640,61,Male,Headache,149,112,37.5,Asthma,High
+PID-0641,73,Male,Breathlessness,125,100,36.2,Heart Disease,High
+PID-0642,50,Male,Chest Pain,159,83,38.3,Heart Disease,High
+PID-0643,34,Female,Injury,178,65,37.6,Heart Disease,High
+PID-0644,53,Female,Injury,114,84,39.8,Diabetes,High
+PID-0645,77,Male,Breathlessness,99,118,39.9,Hypertension,High
+PID-0646,81,Male,Injury,117,76,37.1,Heart Disease,Low
+PID-0647,41,Male,Injury,137,122,37.1,Asthma,High
+PID-0648,55,Male,Chest Pain,111,71,38.3,Diabetes,High
+PID-0649,86,Male,Fever,142,99,38.4,Diabetes,Medium
+PID-0650,7,Female,Headache,151,93,36.5,None,Medium
+PID-0651,24,Female,Breathlessness,160,114,36.0,Heart Disease,High
+PID-0652,56,Male,Chest Pain,92,113,37.9,Asthma,High
+PID-0653,70,Female,Injury,171,114,37.9,None,High
+PID-0654,1,Male,Breathlessness,174,78,38.7,None,High
+PID-0655,50,Male,Injury,145,69,37.7,None,Medium
+PID-0656,35,Female,Chest Pain,99,81,39.5,Heart Disease,High
+PID-0657,15,Male,Injury,165,127,37.9,Hypertension,High
+PID-0658,4,Male,Headache,149,115,36.2,Diabetes,High
+PID-0659,83,Female,Breathlessness,91,65,39.9,Diabetes,High
+PID-0660,36,Female,Chest Pain,104,121,36.5,Asthma,High
+PID-0661,50,Male,Breathlessness,160,77,39.8,Heart Disease,High
+PID-0662,24,Male,Injury,147,74,36.5,Diabetes,Medium
+PID-0663,34,Female,Injury,102,122,37.0,None,High
+PID-0664,52,Male,Chest Pain,170,70,38.3,Hypertension,High
+PID-0665,51,Female,Breathlessness,158,60,36.9,Asthma,High
+PID-0666,31,Female,Injury,168,69,37.2,Asthma,High
+PID-0667,52,Female,Injury,176,97,39.2,Asthma,High
+PID-0668,86,Female,Headache,157,87,39.5,None,High
+PID-0669,52,Male,Injury,174,67,37.8,Diabetes,High
+PID-0670,42,Female,Breathlessness,136,70,37.1,Diabetes,High
+PID-0671,57,Female,Injury,167,120,39.1,Diabetes,High
+PID-0672,19,Female,Injury,101,91,36.3,Asthma,Low
+PID-0673,82,Male,Chest Pain,161,127,36.5,Asthma,High
+PID-0674,28,Male,Injury,125,74,38.1,Heart Disease,Medium
+PID-0675,72,Female,Breathlessness,94,91,37.1,Diabetes,High
+PID-0676,35,Male,Headache,162,124,39.2,Asthma,High
+PID-0677,53,Male,Fever,170,96,38.4,Diabetes,High
+PID-0678,27,Male,Headache,116,108,36.2,Hypertension,Low
+PID-0679,60,Male,Fever,153,80,37.4,Heart Disease,Medium
+PID-0680,87,Female,Headache,162,64,39.3,Hypertension,High
+PID-0681,15,Female,Fever,154,90,36.7,Heart Disease,Medium
+PID-0682,62,Male,Headache,153,104,38.0,Asthma,Medium
+PID-0683,3,Female,Chest Pain,132,80,40.0,None,High
+PID-0684,88,Male,Breathlessness,151,105,39.3,Diabetes,High
+PID-0685,80,Male,Chest Pain,126,97,37.1,Diabetes,High
+PID-0686,83,Female,Fever,108,81,39.8,Heart Disease,High
+PID-0687,76,Male,Breathlessness,114,87,39.4,Heart Disease,High
+PID-0688,21,Male,Injury,125,107,37.0,Asthma,Low
+PID-0689,76,Female,Headache,145,128,37.7,Diabetes,High
+PID-0690,90,Male,Breathlessness,103,69,36.1,None,High
+PID-0691,40,Male,Breathlessness,175,71,37.9,Diabetes,High
+PID-0692,52,Male,Headache,170,127,36.3,Diabetes,High
+PID-0693,57,Female,Headache,93,120,37.2,Heart Disease,High
+PID-0694,74,Male,Injury,101,100,36.8,Hypertension,Low
+PID-0695,87,Female,Breathlessness,115,88,39.9,Diabetes,High
+PID-0696,40,Female,Chest Pain,133,78,36.6,None,High
+PID-0697,39,Female,Fever,132,110,38.7,Hypertension,Medium
+PID-0698,6,Male,Fever,113,93,39.8,None,High
+PID-0699,87,Male,Chest Pain,163,102,37.6,Diabetes,High
+PID-0700,54,Male,Fever,136,89,38.1,Diabetes,Medium
+PID-0701,2,Male,Headache,118,114,39.7,None,High
+PID-0702,77,Female,Chest Pain,179,72,37.3,Diabetes,High
+PID-0703,70,Female,Chest Pain,141,119,36.5,Asthma,High
+PID-0704,5,Male,Fever,103,72,36.9,Diabetes,Low
+PID-0705,75,Female,Fever,156,119,36.2,Heart Disease,High
+PID-0706,81,Female,Chest Pain,121,75,36.7,Heart Disease,High
+PID-0707,89,Male,Injury,166,84,37.1,Asthma,High
+PID-0708,39,Female,Chest Pain,135,93,37.8,Asthma,High
+PID-0709,31,Female,Injury,162,96,37.9,Hypertension,High
+PID-0710,84,Male,Headache,138,120,38.5,Asthma,High
+PID-0711,74,Female,Chest Pain,128,95,38.6,Diabetes,High
+PID-0712,82,Male,Headache,159,73,39.4,Diabetes,High
+PID-0713,89,Male,Headache,153,115,40.0,Hypertension,High
+PID-0714,77,Male,Breathlessness,124,122,37.1,None,High
+PID-0715,55,Female,Breathlessness,130,75,40.0,Asthma,High
+PID-0716,80,Male,Breathlessness,129,61,38.9,Diabetes,High
+PID-0717,15,Male,Headache,167,64,39.5,Hypertension,High
+PID-0718,17,Male,Fever,151,99,39.1,Heart Disease,High
+PID-0719,26,Female,Injury,171,122,37.4,Hypertension,High
+PID-0720,1,Male,Breathlessness,92,95,39.1,Diabetes,High
+PID-0721,46,Male,Fever,162,129,38.1,Diabetes,High
+PID-0722,33,Male,Fever,148,86,36.3,Hypertension,Medium
+PID-0723,72,Female,Chest Pain,122,61,39.0,Diabetes,High
+PID-0724,89,Female,Injury,128,126,39.3,Asthma,High
+PID-0725,49,Male,Chest Pain,125,123,37.0,Heart Disease,High
+PID-0726,33,Female,Injury,178,66,38.2,Heart Disease,High
+PID-0727,29,Male,Breathlessness,96,75,39.3,None,High
+PID-0728,16,Male,Injury,115,105,39.0,Hypertension,Medium
+PID-0729,31,Male,Fever,103,80,39.1,Hypertension,High
+PID-0730,76,Female,Headache,112,84,36.7,Hypertension,Low
+PID-0731,15,Female,Chest Pain,149,100,38.8,Diabetes,High
+PID-0732,52,Male,Breathlessness,90,127,36.8,Asthma,High
+PID-0733,23,Male,Chest Pain,116,80,37.0,Diabetes,High
+PID-0734,14,Male,Chest Pain,166,60,38.6,None,High
+PID-0735,5,Male,Injury,162,113,38.0,None,High
+PID-0736,81,Male,Breathlessness,114,76,38.0,Hypertension,High
+PID-0737,20,Male,Headache,156,108,36.6,Hypertension,Medium
+PID-0738,85,Female,Headache,168,72,38.6,Diabetes,High
+PID-0739,16,Female,Injury,135,79,37.0,Hypertension,Low
+PID-0740,4,Female,Headache,138,124,39.0,Asthma,High
+PID-0741,30,Female,Breathlessness,113,110,36.6,None,High
+PID-0742,20,Female,Injury,93,65,36.2,Asthma,Low
+PID-0743,72,Female,Breathlessness,148,103,39.8,Diabetes,High
+PID-0744,67,Female,Chest Pain,102,75,36.8,None,High
+PID-0745,5,Male,Injury,109,82,38.6,Diabetes,Medium
+PID-0746,3,Male,Injury,125,114,36.3,Hypertension,High
+PID-0747,14,Male,Fever,123,68,39.2,Diabetes,High
+PID-0748,82,Male,Breathlessness,172,69,37.1,Asthma,High
+PID-0749,1,Female,Chest Pain,174,90,36.6,None,High
+PID-0750,33,Female,Headache,96,108,37.3,Diabetes,Low
+PID-0751,39,Male,Chest Pain,171,93,36.8,Heart Disease,High
+PID-0752,66,Male,Breathlessness,149,67,39.6,None,High
+PID-0753,12,Male,Fever,161,76,36.4,None,High
+PID-0754,78,Male,Injury,127,129,38.9,Heart Disease,High
+PID-0755,19,Female,Chest Pain,143,104,38.1,Heart Disease,High
+PID-0756,26,Male,Fever,102,76,39.0,Asthma,Medium
+PID-0757,6,Male,Headache,157,100,39.4,Hypertension,High
+PID-0758,81,Male,Injury,169,75,36.4,Asthma,High
+PID-0759,22,Female,Headache,149,112,38.2,None,High
+PID-0760,66,Male,Headache,106,101,39.9,Hypertension,High
+PID-0761,4,Male,Chest Pain,91,111,36.9,None,High
+PID-0762,22,Male,Chest Pain,179,60,38.0,None,High
+PID-0763,29,Male,Fever,121,88,37.8,Diabetes,Low
+PID-0764,78,Female,Headache,117,123,39.4,Diabetes,High
+PID-0765,86,Female,Breathlessness,125,74,36.9,Hypertension,High
+PID-0766,83,Female,Breathlessness,122,100,38.1,Heart Disease,High
+PID-0767,3,Female,Chest Pain,135,81,39.9,Heart Disease,High
+PID-0768,60,Female,Fever,126,89,39.3,Diabetes,High
+PID-0769,69,Male,Injury,160,108,37.3,Hypertension,Medium
+PID-0770,62,Male,Injury,126,97,38.5,None,Medium
+PID-0771,61,Male,Chest Pain,167,111,39.0,None,High
+PID-0772,45,Female,Chest Pain,173,115,39.3,Asthma,High
+PID-0773,78,Male,Chest Pain,125,111,37.6,Hypertension,High
+PID-0774,42,Male,Fever,124,74,37.0,Asthma,Low
+PID-0775,46,Male,Fever,116,130,36.5,Heart Disease,High
+PID-0776,70,Female,Fever,105,106,39.1,Hypertension,High
+PID-0777,78,Female,Chest Pain,91,106,38.5,Diabetes,High
+PID-0778,65,Female,Injury,177,74,37.1,Asthma,High
+PID-0779,1,Female,Injury,154,91,39.4,None,High
+PID-0780,35,Male,Injury,168,82,38.6,Hypertension,High
+PID-0781,32,Female,Fever,172,62,39.6,None,High
+PID-0782,75,Female,Breathlessness,171,125,38.0,Asthma,High
+PID-0783,85,Female,Breathlessness,105,126,36.8,Heart Disease,High
+PID-0784,15,Female,Breathlessness,93,85,39.4,Hypertension,High
+PID-0785,78,Male,Fever,170,124,38.6,None,High
+PID-0786,40,Female,Headache,146,103,38.6,Diabetes,Medium
+PID-0787,23,Male,Breathlessness,138,92,36.5,Heart Disease,High
+PID-0788,73,Female,Injury,100,81,39.9,Asthma,High
+PID-0789,75,Male,Chest Pain,147,122,37.5,Hypertension,High
+PID-0790,47,Male,Headache,116,63,37.9,Asthma,Low
+PID-0791,78,Female,Fever,130,73,38.3,Diabetes,Medium
+PID-0792,86,Female,Breathlessness,116,87,38.9,Diabetes,High
+PID-0793,40,Male,Injury,97,86,36.1,Hypertension,Low
+PID-0794,55,Male,Chest Pain,127,70,39.5,None,High
+PID-0795,34,Male,Injury,168,95,36.3,Heart Disease,High
+PID-0796,26,Male,Chest Pain,106,111,36.4,Asthma,High
+PID-0797,45,Male,Injury,109,113,38.5,None,High
+PID-0798,73,Male,Injury,114,77,37.7,None,Low
+PID-0799,61,Male,Breathlessness,128,120,38.4,Asthma,High
+PID-0800,85,Male,Headache,115,84,38.9,None,Medium
+PID-0801,79,Male,Chest Pain,162,100,38.4,Heart Disease,High
+PID-0802,33,Male,Headache,129,78,38.7,None,Medium
+PID-0803,56,Female,Fever,156,127,39.5,Heart Disease,High
+PID-0804,69,Female,Injury,120,110,37.6,Diabetes,Low
+PID-0805,65,Female,Breathlessness,112,82,37.5,Asthma,High
+PID-0806,54,Male,Injury,112,116,39.9,Heart Disease,High
+PID-0807,8,Female,Injury,134,96,39.0,Heart Disease,Medium
+PID-0808,27,Female,Chest Pain,116,73,39.1,Heart Disease,High
+PID-0809,26,Female,Injury,176,120,36.8,None,High
+PID-0810,84,Male,Headache,141,110,39.9,Diabetes,High
+PID-0811,62,Female,Fever,180,107,37.3,Hypertension,High
+PID-0812,16,Female,Injury,156,75,36.7,None,Medium
+PID-0813,47,Male,Breathlessness,121,84,36.2,Hypertension,High
+PID-0814,86,Male,Headache,150,86,39.1,Heart Disease,High
+PID-0815,12,Female,Breathlessness,117,127,39.9,None,High
+PID-0816,57,Female,Headache,97,94,39.1,Hypertension,High
+PID-0817,1,Male,Chest Pain,169,73,39.0,None,High
+PID-0818,54,Male,Injury,146,81,36.6,Diabetes,Medium
+PID-0819,37,Male,Injury,140,106,38.1,Diabetes,Medium
+PID-0820,11,Female,Breathlessness,127,109,36.3,Hypertension,High
+PID-0821,17,Male,Headache,165,93,38.7,Diabetes,High
+PID-0822,73,Male,Headache,169,108,36.0,Heart Disease,High
+PID-0823,31,Female,Fever,115,96,37.2,Asthma,Low
+PID-0824,21,Female,Breathlessness,157,70,37.7,Diabetes,High
+PID-0825,70,Female,Chest Pain,90,98,38.1,Diabetes,High
+PID-0826,14,Female,Chest Pain,142,100,38.0,Diabetes,High
+PID-0827,46,Male,Injury,148,66,39.6,None,High
+PID-0828,17,Male,Headache,176,102,37.4,Hypertension,High
+PID-0829,18,Male,Fever,96,103,38.1,Diabetes,Medium
+PID-0830,46,Female,Injury,151,61,37.2,None,Medium
+PID-0831,6,Female,Breathlessness,112,60,39.2,Diabetes,High
+PID-0832,82,Male,Fever,163,84,36.1,Hypertension,High
+PID-0833,13,Female,Headache,127,66,38.1,Asthma,Medium
+PID-0834,86,Female,Breathlessness,165,120,39.9,Diabetes,High
+PID-0835,37,Female,Headache,178,110,36.3,None,High
+PID-0836,78,Female,Injury,103,79,39.0,Asthma,Medium
+PID-0837,33,Female,Fever,98,72,37.1,None,Low
+PID-0838,31,Female,Fever,102,121,36.1,Asthma,High
+PID-0839,89,Male,Headache,131,92,39.9,None,High
+PID-0840,82,Male,Chest Pain,157,103,38.2,Hypertension,High
+PID-0841,61,Male,Fever,145,120,36.8,Asthma,High
+PID-0842,47,Male,Headache,131,116,37.9,Asthma,High
+PID-0843,71,Male,Injury,140,99,39.1,Heart Disease,High
+PID-0844,63,Female,Headache,111,117,39.5,Hypertension,High
+PID-0845,36,Male,Injury,119,66,38.7,Heart Disease,Medium
+PID-0846,64,Male,Headache,155,111,36.9,Asthma,High
+PID-0847,67,Male,Fever,114,65,38.0,None,Medium
+PID-0848,23,Male,Headache,171,84,38.3,Heart Disease,High
+PID-0849,52,Male,Headache,108,77,36.2,Diabetes,Low
+PID-0850,89,Male,Injury,148,109,36.4,Hypertension,Medium
+PID-0851,75,Male,Injury,152,125,39.8,Diabetes,High
+PID-0852,9,Male,Injury,142,76,40.0,None,High
+PID-0853,7,Female,Fever,162,108,37.9,Diabetes,High
+PID-0854,84,Female,Chest Pain,128,80,38.8,Heart Disease,High
+PID-0855,23,Female,Headache,172,125,36.9,Heart Disease,High
+PID-0856,39,Male,Headache,148,94,37.1,Asthma,Medium
+PID-0857,30,Female,Breathlessness,147,106,39.1,None,High
+PID-0858,43,Male,Breathlessness,122,60,39.1,Heart Disease,High
+PID-0859,39,Female,Chest Pain,126,74,36.6,Asthma,High
+PID-0860,49,Male,Injury,162,122,38.0,None,High
+PID-0861,15,Female,Breathlessness,106,110,36.7,None,High
+PID-0862,81,Female,Headache,154,77,38.2,Hypertension,Medium
+PID-0863,82,Male,Breathlessness,160,130,36.8,Diabetes,High
+PID-0864,33,Female,Chest Pain,165,81,39.0,None,High
+PID-0865,43,Female,Fever,115,116,37.9,Heart Disease,High
+PID-0866,68,Male,Injury,136,101,36.9,Heart Disease,Low
+PID-0867,78,Female,Fever,115,74,37.3,Diabetes,Low
+PID-0868,22,Female,Chest Pain,167,114,36.5,Hypertension,High
+PID-0869,6,Female,Fever,153,64,37.2,Asthma,Medium
+PID-0870,46,Male,Headache,108,122,39.1,None,High
+PID-0871,53,Female,Breathlessness,147,108,38.3,Diabetes,High
+PID-0872,1,Male,Fever,108,73,36.1,Asthma,Low
+PID-0873,42,Female,Breathlessness,174,117,36.9,Asthma,High
+PID-0874,72,Male,Breathlessness,118,124,38.1,Heart Disease,High
+PID-0875,56,Male,Chest Pain,172,104,39.4,Diabetes,High
+PID-0876,36,Male,Chest Pain,132,130,39.8,Diabetes,High
+PID-0877,63,Female,Fever,128,104,36.7,Heart Disease,Low
+PID-0878,31,Female,Injury,128,65,36.4,Heart Disease,Low
+PID-0879,54,Male,Headache,99,72,38.3,Hypertension,Medium
+PID-0880,29,Female,Breathlessness,115,93,36.9,Asthma,High
+PID-0881,7,Male,Fever,172,113,38.7,Heart Disease,High
+PID-0882,65,Female,Fever,175,71,37.2,None,High
+PID-0883,70,Female,Chest Pain,142,79,38.0,Heart Disease,High
+PID-0884,24,Female,Headache,180,106,38.4,Heart Disease,High
+PID-0885,28,Female,Injury,151,63,37.8,None,Medium
+PID-0886,46,Male,Breathlessness,115,89,39.9,Heart Disease,High
+PID-0887,44,Female,Headache,114,120,39.0,Heart Disease,High
+PID-0888,72,Male,Headache,136,80,39.4,Asthma,High
+PID-0889,77,Male,Injury,127,129,36.2,None,High
+PID-0890,23,Male,Fever,165,61,36.2,Asthma,High
+PID-0891,17,Male,Breathlessness,120,63,36.3,Heart Disease,High
+PID-0892,40,Female,Headache,172,109,38.4,Hypertension,High
+PID-0893,64,Female,Chest Pain,149,73,36.5,Diabetes,High
+PID-0894,61,Male,Injury,163,97,37.1,None,High
+PID-0895,87,Male,Breathlessness,151,114,38.5,Heart Disease,High
+PID-0896,16,Female,Chest Pain,94,97,38.5,Hypertension,High
+PID-0897,45,Female,Headache,129,83,39.9,Asthma,High
+PID-0898,63,Male,Injury,99,100,36.5,None,Low
+PID-0899,74,Male,Chest Pain,100,99,39.2,None,High
+PID-0900,37,Male,Fever,119,82,38.5,None,Medium
+PID-0901,50,Male,Breathlessness,90,128,38.5,Asthma,High
+PID-0902,77,Male,Chest Pain,146,124,38.6,None,High
+PID-0903,44,Female,Injury,177,120,37.6,Asthma,High
+PID-0904,64,Male,Chest Pain,131,84,37.2,Hypertension,High
+PID-0905,33,Male,Breathlessness,96,111,37.3,Hypertension,High
+PID-0906,73,Male,Chest Pain,149,126,38.7,Asthma,High
+PID-0907,83,Female,Fever,179,73,38.1,Diabetes,High
+PID-0908,74,Male,Fever,148,110,36.6,Asthma,Medium
+PID-0909,2,Male,Injury,150,90,36.1,Hypertension,Medium
+PID-0910,34,Female,Fever,149,128,39.6,None,High
+PID-0911,42,Male,Breathlessness,124,99,37.2,Hypertension,High
+PID-0912,8,Female,Headache,142,75,36.8,Hypertension,Medium
+PID-0913,32,Female,Fever,97,104,39.7,Heart Disease,High
+PID-0914,26,Female,Breathlessness,103,64,38.3,Diabetes,High
+PID-0915,42,Female,Injury,170,69,36.7,Hypertension,High
+PID-0916,89,Female,Headache,90,85,38.3,Hypertension,Medium
+PID-0917,67,Male,Fever,162,92,37.8,None,High
+PID-0918,3,Male,Chest Pain,159,72,37.7,None,High
+PID-0919,71,Female,Chest Pain,149,97,38.5,None,High
+PID-0920,67,Male,Breathlessness,98,118,37.5,None,High
+PID-0921,14,Female,Headache,112,70,39.9,Heart Disease,High
+PID-0922,25,Male,Breathlessness,100,130,36.1,None,High
+PID-0923,87,Male,Fever,123,125,38.2,None,High
+PID-0924,15,Male,Chest Pain,126,89,36.7,None,High
+PID-0925,86,Male,Headache,121,100,38.8,Asthma,Medium
+PID-0926,31,Female,Headache,147,90,36.2,Asthma,Medium
+PID-0927,64,Male,Breathlessness,90,125,37.1,Diabetes,High
+PID-0928,5,Male,Chest Pain,152,93,36.0,Diabetes,High
+PID-0929,30,Male,Fever,117,95,39.1,Diabetes,High
+PID-0930,24,Female,Injury,151,71,36.9,Hypertension,Medium
+PID-0931,2,Female,Breathlessness,166,88,37.2,Asthma,High
+PID-0932,80,Male,Breathlessness,102,89,37.5,Diabetes,High
+PID-0933,51,Male,Chest Pain,176,86,36.6,Asthma,High
+PID-0934,75,Female,Injury,179,121,36.1,Heart Disease,High
+PID-0935,32,Female,Headache,149,117,38.7,Hypertension,High
+PID-0936,79,Female,Chest Pain,148,76,37.1,Heart Disease,High
+PID-0937,38,Male,Chest Pain,131,116,36.3,Diabetes,High
+PID-0938,65,Female,Breathlessness,107,98,40.0,Hypertension,High
+PID-0939,83,Male,Headache,154,130,37.7,Heart Disease,High
+PID-0940,12,Female,Breathlessness,168,101,37.5,Asthma,High
+PID-0941,61,Female,Fever,123,76,39.3,Hypertension,High
+PID-0942,20,Female,Fever,136,104,39.1,None,High
+PID-0943,22,Female,Breathlessness,130,71,38.2,Diabetes,High
+PID-0944,55,Male,Injury,163,85,37.8,None,High
+PID-0945,6,Female,Fever,173,88,39.1,Hypertension,High
+PID-0946,10,Female,Injury,120,68,37.2,Asthma,Low
+PID-0947,53,Male,Breathlessness,158,94,39.9,Asthma,High
+PID-0948,66,Male,Injury,91,94,39.9,Diabetes,High
+PID-0949,82,Male,Fever,136,126,37.6,Heart Disease,High
+PID-0950,28,Male,Fever,118,130,39.4,Hypertension,High
+PID-0951,47,Female,Chest Pain,167,116,38.1,Diabetes,High
+PID-0952,46,Male,Breathlessness,99,87,38.2,Asthma,High
+PID-0953,17,Male,Fever,103,75,39.4,Hypertension,High
+PID-0954,22,Male,Chest Pain,90,68,39.9,Hypertension,High
+PID-0955,50,Male,Headache,161,105,39.2,Diabetes,High
+PID-0956,24,Male,Fever,156,81,39.2,Heart Disease,High
+PID-0957,69,Male,Fever,157,68,39.3,Hypertension,High
+PID-0958,32,Female,Breathlessness,159,73,37.7,Hypertension,High
+PID-0959,72,Male,Breathlessness,101,67,36.6,Heart Disease,High
+PID-0960,53,Female,Fever,109,62,38.8,Asthma,Medium
+PID-0961,24,Male,Injury,149,109,37.8,Heart Disease,Medium
+PID-0962,25,Male,Chest Pain,165,86,36.2,Diabetes,High
+PID-0963,1,Male,Breathlessness,110,123,37.7,Asthma,High
+PID-0964,49,Male,Headache,99,106,36.0,Asthma,Low
+PID-0965,41,Male,Fever,130,91,38.8,Heart Disease,Medium
+PID-0966,56,Male,Fever,99,110,39.7,Heart Disease,High
+PID-0967,20,Female,Fever,115,90,36.7,Heart Disease,Low
+PID-0968,3,Male,Injury,179,87,36.7,Hypertension,High
+PID-0969,47,Male,Headache,96,129,36.6,Hypertension,High
+PID-0970,83,Male,Breathlessness,176,72,39.2,Heart Disease,High
+PID-0971,4,Male,Chest Pain,164,129,36.7,None,High
+PID-0972,85,Female,Breathlessness,126,98,39.4,Asthma,High
+PID-0973,25,Female,Breathlessness,133,92,39.8,None,High
+PID-0974,55,Female,Injury,177,114,39.5,Heart Disease,High
+PID-0975,11,Female,Chest Pain,113,128,40.0,Diabetes,High
+PID-0976,15,Female,Fever,141,74,39.1,Heart Disease,High
+PID-0977,14,Female,Breathlessness,156,109,38.4,None,High
+PID-0978,50,Male,Chest Pain,118,76,36.1,Hypertension,High
+PID-0979,88,Male,Chest Pain,150,69,38.3,None,High
+PID-0980,49,Female,Injury,129,108,37.3,None,Low
+PID-0981,21,Male,Breathlessness,101,103,36.5,Asthma,High
+PID-0982,83,Female,Headache,134,70,39.8,Hypertension,High
+PID-0983,76,Female,Injury,107,61,38.8,Asthma,Medium
+PID-0984,3,Female,Fever,140,103,37.3,Asthma,Medium
+PID-0985,46,Female,Injury,149,83,36.7,None,Medium
+PID-0986,5,Male,Breathlessness,140,130,36.8,None,High
+PID-0987,50,Male,Headache,134,83,39.7,Hypertension,High
+PID-0988,23,Male,Headache,115,61,39.4,Hypertension,High
+PID-0989,74,Male,Breathlessness,138,128,38.2,Heart Disease,High
+PID-0990,35,Female,Breathlessness,147,95,37.7,Hypertension,High
+PID-0991,83,Female,Chest Pain,167,60,37.1,None,High
+PID-0992,11,Female,Breathlessness,137,73,36.2,Asthma,High
+PID-0993,57,Male,Injury,107,123,40.0,Heart Disease,High
+PID-0994,32,Male,Injury,148,78,38.5,Hypertension,Medium
+PID-0995,83,Female,Chest Pain,95,97,38.2,None,High
+PID-0996,87,Female,Fever,176,117,37.1,None,High
+PID-0997,48,Male,Injury,140,74,38.9,Hypertension,Medium
+PID-0998,47,Male,Chest Pain,165,81,37.5,None,High
+PID-0999,14,Female,Headache,116,75,39.8,Asthma,High
+PID-1000,4,Male,Injury,142,114,39.4,Diabetes,High

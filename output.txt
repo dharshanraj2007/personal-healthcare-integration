@@ -1,0 +1,29 @@
+﻿=======================================================
+  AI Triage Prediction - Test Run
+=======================================================
+
+[INPUT] Patient Input:
+    Age                          65
+    Gender                       Male
+    Symptoms                     Chest Pain
+    Blood_Pressure               170
+    Heart_Rate                   115
+    Temperature                  38.5
+    Pre_Existing_Conditions      Hypertension
+
+-------------------------------------------------------
+[RESULT] Prediction Result:
+
+    Risk Level            : High
+    Confidence            : 100.00%
+    Recommended Department: Cardiology
+
+[FACTORS] Top Risk Factors:
+    1. Blood_Pressure           0.2549  ##########
+    2. Temperature              0.2432  #########
+    3. Symptoms                 0.2406  #########
+    4. Heart_Rate               0.1776  #######
+
+=======================================================
+  [OK] Test completed successfully
+=======================================================
